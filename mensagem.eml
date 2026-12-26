@@ -1,0 +1,15 @@
+From: Central de Treino <avisos@loja.example>
+To: leitor@estudo.invalid
+Reply-To: retorno@caixa.invalid
+Return-Path: <envio@envios.invalid>
+Authentication-Results: mx.estudo.invalid; spf=pass smtp.mailfrom=envios.invalid;
+ dkim=none; dmarc=fail header.from=loja.example
+Date: Sun, 20 Dec 2026 12:00:00 +0000
+Subject: [SIMULACAO] Comparacao de enderecos
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Exercício offline com domínios reservados. Não abra os links.</p>
+<a href="https://loja.example/ajuda">loja.example</a>
+<a href="https://central.invalid/resumo">loja.example</a>
+<a href="https://loja.example.revisao.invalid/manual">loja.example</a>
